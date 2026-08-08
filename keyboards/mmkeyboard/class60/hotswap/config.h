@@ -2,6 +2,9 @@
 
 #pragma once
 
+/* Split right shift on by default, backspace unsplit (EEPROM reset value) */
+#define VIA_EEPROM_LAYOUT_OPTIONS_DEFAULT 0x01
+
 /* Solenoid (haptic feedback) */
 #define SOLENOID_PIN B3
 #define HAPTIC_ENABLE_PIN A15
