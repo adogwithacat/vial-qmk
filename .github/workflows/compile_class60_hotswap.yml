@@ -1,0 +1,41 @@
+name: Compile Class60 Hotswap
+
+on:
+  push:
+    paths:
+      - 'keyboards/mmkeyboard/class60/**'
+      - '.github/workflows/compile_class60_hotswap.yml'
+  pull_request:
+    paths:
+      - 'keyboards/mmkeyboard/class60/**'
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build mmkeyboard/class60/hotswap:vial
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli@sha256:2dc05fc9f32efebd6b05c2b8676ee548358bc7e151e9dbf4dac6b6eed4513b07
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          persist-credentials: false
+
+      - name: Compile
+        id: compile
+        run: |
+          git config --global --add safe.directory "$(pwd)"
+          qmk compile -kb mmkeyboard/class60/hotswap -km vial
+
+      - name: Upload firmware
+        if: ${{ always() && steps.compile.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: mmkeyboard_class60_hotswap_vial
+          path: |
+            *.uf2
+            *.bin
+            *.hex
+          if-no-files-found: error
