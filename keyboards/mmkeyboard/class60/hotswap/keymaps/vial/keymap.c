@@ -18,7 +18,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS  , KC_TRNS, KC_TRNS, KC_TRNS        ,                                                                    KC_TRNS , CK_TOGG , HF_TOGG
     ),
     [2] = LAYOUT(
-        KC_TRNS  , KC_0   , KC_0   , KC_0           , KC_2    , KC_TRNS, KC_TRNS, KC_TRNS  , KC_TRNS, KC_TRNS , KC_TRNS, KC_TRNS , KC_TRNS , KC_TRNS  ,
+        KC_TRNS  , KC_0   , KC_0   , KC_0           , KC_3    , KC_TRNS, KC_TRNS, KC_TRNS  , KC_TRNS, KC_TRNS , KC_TRNS, KC_TRNS , KC_TRNS , KC_TRNS  ,
         KC_TRNS  , KC_TRNS, KC_TRNS, KC_TRNS        , KC_TRNS , KC_TRNS, KC_TRNS, KC_TRNS  , KC_TRNS, KC_TRNS , KC_TRNS, KC_TRNS , KC_TRNS , KC_TRNS  ,
         KC_TRNS  , KC_TRNS, KC_TRNS, KC_TRNS        , KC_TRNS , KC_TRNS, KC_TRNS, KC_TRNS  , KC_TRNS, KC_TRNS , KC_TRNS, KC_TRNS , KC_TRNS , KC_TRNS  ,
         KC_TRNS  ,          KC_TRNS, KC_TRNS        , KC_TRNS , KC_TRNS, KC_TRNS, KC_TRNS  , KC_TRNS, KC_TRNS , KC_TRNS, KC_TRNS , KC_TRNS , KC_TRNS  ,
